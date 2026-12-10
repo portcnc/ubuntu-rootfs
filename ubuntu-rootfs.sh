@@ -616,7 +616,7 @@ esac
 
 # check prerequisites
 required debootstrap
-required qemu-arm-static qemu-user-static
+required qemu-arm64 qemu-user-binfmt
 required chroot coreutils
 required tar
 required sfdisk fdisk
