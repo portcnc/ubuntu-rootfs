@@ -616,7 +616,7 @@ esac
 
 # check prerequisites
 required debootstrap
-required qemu-arm64 qemu-user-binfmt
+required qemu-aarch64 qemu-user-binfmt
 required chroot coreutils
 required tar
 required sfdisk fdisk
@@ -634,10 +634,10 @@ debootstrap --arch=$ARCH --foreign $DIST $outdir
 # install qemu to rootfs
 case "$ARCH" in
 	armhf)
-		cp /usr/bin/qemu-arm-static $outdir/usr/bin
+		cp /usr/bin/qemu-arm $outdir/usr/bin
 		;;
 	arm64)
-		cp /usr/bin/qemu-aarch64-static $outdir/usr/bin
+		cp /usr/bin/qemu-aarch64 $outdir/usr/bin
 		;;
 esac
 
