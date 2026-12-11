@@ -1,6 +1,6 @@
 #!/bin/bash
 #
-# requires debootstrap qemu-user-static binfmt-support coreutils u-boot-tools mtd-utils
+# requires debootstrap qemu-user-binfmt binfmt-support coreutils u-boot-tools mtd-utils
 #          sfdisk bzip2
 #
 set -e
@@ -674,7 +674,7 @@ export DEBIAN_FRONTEND=noninteractive
 chroot $outdir /bin/bash -c "second_stage"
 
 # cleanup
-rm $outdir/usr/bin/qemu-*-static # remove qemu
+rm $outdir/usr/bin/qemu-* # remove qemu
 
 # create package manifest (name/ver) and package list (name)
 echo "Creating package manifests"
