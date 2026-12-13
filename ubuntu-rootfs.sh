@@ -334,6 +334,9 @@ EOF
 	apt install -y bzip2
 	apt install -y psmisc
 
+	# PortCNC
+	apt install -y samba liburing2
+
 	# distro specific packages
 	case "$distro" in
 		noble)
